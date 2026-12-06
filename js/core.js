@@ -1,6 +1,6 @@
 // Duka · Config, pricing, helpers, start-up, offline sales queue, branches.
 // Plain browser script: loaded in order by index.html and shares the page's global scope.
-const SUPABASE_URL='https://tlcoxnnliwrvmnezsiqh.supabase.co', SUPABASE_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRsY294bm5saXdydm1uZXpzaXFoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTExMzY1MDUsImV4cCI6MjEwNjcxMjUwNX0.KpGzlT0Uplk1gWxBgByTBXkSF693zfo0bRjYilrU2Qc';
+const SUPABASE_URL='https://jglyafgrpnfkqhqhrxnb.supabase.co', SUPABASE_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpnbHlhZmdycG5ma3FocWhyeG5iIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1ODkyNTMsImV4cCI6MjExMjE2NTI1M30.Gl3v65cSEUKXHIJ7DQLfGNBlEujU1ckcAU5LWUuF0z0';
 const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=s=>document.querySelector(s), app=$('#app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

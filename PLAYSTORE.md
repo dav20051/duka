@@ -5,7 +5,7 @@ Duka is already an installable web app (PWA). Google Play accepts it as an Andro
 No rewrite is needed, and every update to the website reaches the Play Store app automatically.
 
 ## What you need
-1. **The domain** `kabarnetduka.co.ke` connected to Vercel. Use the final domain, not `duka-lyart.vercel.app`, because the app is tied to it.
+1. **The domain** `kabarnetduka.co.ke` connected to Vercel. Use the final domain, not the `.vercel.app` address, because the app is tied to it.
 2. **A Google Play developer account**: <https://play.google.com/console>, one-time fee of US$25, paid with a card.
    Register as an organisation (JOEDFRAME TECHNOLOGIES) if you can. Google asks for a D-U-N-S number for organisations; an individual account is quicker.
 3. A privacy policy URL: `https://kabarnetduka.co.ke/privacy.html` (already written).

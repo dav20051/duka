@@ -18,7 +18,7 @@ Everything below is already built and deployed. Each feature stays off until its
 | `MPESA_PARTY_B` | only for a Till: the Till number |
 | `MPESA_ENV` | `production` (leave out to use the Daraja sandbox) |
 | `MPESA_CALLBACK_TOKEN` | a long random secret you make up |
-| `MPESA_CALLBACK_URL` | `https://tlcoxnnliwrvmnezsiqh.supabase.co/functions/v1/mpesa-callback?token=<the same secret>` |
+| `MPESA_CALLBACK_URL` | `https://jglyafgrpnfkqhqhrxnb.supabase.co/functions/v1/mpesa-callback?token=<the same secret>` |
 
 4. Ask Claude to switch it on, or run in the SQL editor:
    `update private.settings set value = 'true' where key = 'mpesa_stk_enabled';`

@@ -51,7 +51,7 @@ const R=[];const check=(n,ok,x='')=>R.push(`${ok?'PASS':'FAIL'}  ${n}${x?'  ('+x
  check('cash card shows the count',/short KES 60/.test(await page.locator('main').innerText()));
  // Period switch
  await page.click('.per button:has-text("This month")');await page.waitForTimeout(300);
- m=await page.locator('main').innerText();check('This month: range label + comparison',/Nov – /.test(m)&&/vs same days last month/.test(m)&&!/Count the cash/.test(m));
+ m=await page.locator('main').innerText();check('This month: range label + comparison',new RegExp(new Date(Date.now()+3*3600e3).toLocaleString('en-GB',{month:'short',timeZone:'UTC'})+' – ').test(m)&&/vs same days last month/.test(m)&&!/Count the cash/.test(m));
  await page.click('.per button:has-text("Today")');await page.waitForTimeout(200);
  await page.screenshot({path:OUT+'today-1.png',fullPage:false});
  // Summary
